@@ -1,0 +1,47 @@
+{% extends "layout.html" %}
+{% block content %}
+<header class="site-header">
+    <h1>🏡 Find Your Next Rental</h1>
+    <p class="tagline">
+        Search thousands of verified rental properties across the city — from cozy apartments to spacious family homes.
+    </p>
+</header>
+
+<section class="search-bar">
+    <p class="search-instructions">
+        Use the filters below to narrow down your search. Click “Search” to view results on the map and in the listings section.
+    </p>
+    <input type="text" id="location" placeholder="Enter city, neighborhood, or landmark">
+    <input type="number" id="min_price" placeholder="Min Price (USD)">
+    <input type="number" id="max_price" placeholder="Max Price (USD)">
+    <select id="bedrooms">
+        <option value="">Any Bedrooms</option>
+        <option value="1">1+ Bedroom</option>
+        <option value="2">2+ Bedrooms</option>
+        <option value="3">3+ Bedrooms</option>
+    </select>
+    <select id="property_type">
+        <option value="">Any Type</option>
+        <option value="Apartment">Apartment</option>
+        <option value="House">House</option>
+        <option value="Studio">Studio</option>
+    </select>
+    <button class="search-btn" onclick="searchProperties()">🔍 Search</button>
+</section>
+
+<section id="map-section">
+    <h2>Explore Properties on the Map</h2>
+    <p class="map-description">
+        Zoom in to see available rentals in your preferred area. Click on a marker to view property details.
+    </p>
+    <div id="map"></div>
+</section>
+
+<section id="listings-section">
+    <h2>Available Rentals</h2>
+    <p class="listings-description">
+        Browse through our curated list of properties. Each listing includes a gallery, details, and an inquiry form.
+    </p>
+    <div id="listings"></div>
+</section>
+{% endblock %}

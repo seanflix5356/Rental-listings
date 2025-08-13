@@ -1,0 +1,41 @@
+{% extends "layout.html" %}
+{% block content %}
+<div class="container">
+  <header>
+    <h1>🏡 Find Your Next Rental</h1>
+    <p class="tagline">
+      Search thousands of verified rental properties across the city — from cozy apartments to spacious family homes.
+    </p>
+  </header>
+
+  <section class="search-card">
+    <div class="row">
+      <input id="q-location" placeholder="Location" />
+      <input id="q-min" type="number" placeholder="Min Price" />
+      <input id="q-max" type="number" placeholder="Max Price" />
+      <select id="q-bedrooms">
+        <option value="">Any Bedrooms</option>
+        <option value="1">1+ Bedroom</option>
+        <option value="2">2+ Bedrooms</option>
+        <option value="3">3+ Bedrooms</option>
+      </select>
+      <select id="q-type">
+        <option value="">Any Type</option>
+        <option value="Apartment">Apartment</option>
+        <option value="House">House</option>
+        <option value="Studio">Studio</option>
+      </select>
+      <button id="btn-search">🔍 Search</button>
+    </div>
+  </section>
+
+  <div class="map-listing-wrapper">
+    <div id="map"></div>
+    <div>
+      <div id="listings" class="listings-grid"></div>
+      <div id="sentinel" class="sentinel"></div>
+    </div>
+  </div>
+</div>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% endblock %}

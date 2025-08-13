@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "Modern Apartment",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "size_sqft": 900,
+      "property_type": "Apartment",
+      "address": "Downtown",
+      "price": 80000,
+      "images": [
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80"
+      ],
+      "coords": [-1.286389, 36.817223]
+    },
+    {
+      "id": 2,
+      "title": "Family House",
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "size_sqft": 2000,
+      "property_type": "House",
+      "address": "Suburbs",
+      "price": 150000,
+      "images": [
+        "https://images.unsplash.com/photo-1460518451285-97b6aa326961?auto=format&fit=crop&w=400&q=80"
+      ],
+      "coords": [-1.2921, 36.8219]
+    },
+    {
+      "id": 3,
+      "title": "Studio Loft",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "size_sqft": 400,
+      "property_type": "Studio",
+      "address": "City Center",
+      "price": 50000,
+      "images": [
+        "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=400&q=80"
+      ],
+      "coords": [-1.2833, 36.8167]
+    }
+  ],
+  "total_pages": 1
+}
